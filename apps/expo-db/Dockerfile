@@ -3,7 +3,7 @@
 # (interactive) compose services.
 FROM migrate/migrate:v4.20.1 AS migrate
 
-FROM postgres:18.6-alpine3.24
+FROM postgres:19.0-alpine3.24
 
 COPY --from=migrate /usr/local/bin/migrate /usr/local/bin/migrate
 COPY apps/expo-api/migrations /migrations/catalog
