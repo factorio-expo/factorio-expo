@@ -1,7 +1,7 @@
 # expo-postgres: the official image with our server settings
 # (postgresql.conf next to this file). Bump the tag for security fixes and
 # rebuild with `docker compose build --pull`.
-FROM postgres:18.6-alpine3.24
+FROM postgres:19.0-alpine3.24
 
 COPY postgresql.conf /etc/postgresql/postgresql.conf
 
